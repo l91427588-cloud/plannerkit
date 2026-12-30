@@ -1,0 +1,8 @@
+include CHANGELOG.md
+include LICENSE
+include CONTRIBUTING.md SECURITY.md .gitignore .github/workflows/ci.yml
+recursive-include docs *.md
+recursive-include examples *.py
+recursive-include tests *.py
+include tools/verify_release.py
+global-exclude *.pyc

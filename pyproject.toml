@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nerv-plannerkit"
+version = "0.1.0"
+description = "Provider-independent preparation and validation for bounded JSON action plans"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+maintainers = [{ name = "Elanthamizh S" }]
+classifiers = [
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+
+[project.urls]
+Repository = "https://github.com/l91427588-cloud/plannerkit"
+Issues = "https://github.com/l91427588-cloud/plannerkit/issues"
+Security = "https://github.com/l91427588-cloud/plannerkit/security"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["plannerkit"]
+include-package-data = false
